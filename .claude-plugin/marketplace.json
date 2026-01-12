@@ -1,0 +1,35 @@
+{
+  "name": "mastering-aws-cdk-agentic-skill",
+  "owner": {
+    "name": "Rick Hightower",
+    "email": "rick@spillwave.com"
+  },
+  "metadata": {
+    "description": "Guides AWS CDK v2 infrastructure-as-code development in TypeScript with patterns, troubleshooting, and deployment workflows",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mastering-aws-cdk",
+      "description": "Guides AWS CDK v2 infrastructure-as-code development in TypeScript with patterns, troubleshooting, and deployment workflows. Use when creating or refactoring CDK stacks, debugging CloudFormation or CDK deploy errors, setting up CI/CD with GitHub Actions OIDC, or integrating AWS services (Lambda, API Gateway, ECS/Fargate, S3, DynamoDB, EventBridge, Aurora, MSK).",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mastering-aws-cdk"
+      ],
+      "commands": [
+        "./commands/cdk-troubleshoot.md",
+        "./commands/cdk-architecture.md",
+        "./commands/cdk-ci-setup.md",
+        "./commands/cdk-import.md",
+        "./commands/cdk-testing-security.md"
+      ],
+      "agents": [
+        "./agents/cdk-error-watcher.md",
+        "./agents/cdk-setup-advisor.md",
+        "./agents/cdk-architecture-assistant.md",
+        "./agents/cdk-service-patterns.md"
+      ]
+    }
+  ]
+}
