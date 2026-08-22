@@ -1,0 +1,22 @@
+{
+  "name": "mastering-aws-cdk",
+  "version": "1.1.0",
+  "description": "AWS CDK v2 TypeScript guidance: stacks, troubleshooting, CI/CD, service patterns.",
+  "author": {
+    "name": "Rick Hightower",
+    "url": "https://github.com/RichardHightower"
+  },
+  "homepage": "https://github.com/SpillwaveSolutions/mastering-aws-cdk-plugin",
+  "repository": "https://github.com/SpillwaveSolutions/mastering-aws-cdk-plugin",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "grok-build",
+    "codex",
+    "cursor",
+    "agent-plugins",
+    "worklog",
+    "wiki-ticket-sdd"
+  ],
+  "skills": "./skills/"
+}

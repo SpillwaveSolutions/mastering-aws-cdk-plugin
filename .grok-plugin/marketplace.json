@@ -1,0 +1,17 @@
+{
+  "name": "mastering-aws-cdk-marketplace",
+  "description": "Grok marketplace pin. Grok Build also loads Claude plugins zero-config.",
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "mastering-aws-cdk",
+      "source": ".",
+      "description": "AWS CDK v2 TypeScript guidance: stacks, troubleshooting, CI/CD, service patterns.",
+      "version": "1.1.0",
+      "compatibility": {
+        "claude_plugin": true,
+        "zero_config": true
+      }
+    }
+  ]
+}
